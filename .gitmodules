@@ -1,0 +1,18 @@
+[submodule "sign-language"]
+	path = sign-language
+	url = https://github.com/1234khushi/sign-language.git
+[submodule "car-detect"]
+	path = car-detect
+	url = https://github.com/1234khushi/car-detect.git
+[submodule "drowsiness-detect"]
+	path = drowsiness-detect
+	url = https://github.com/1234khushi/drowsiness-detect.git
+[submodule "nationality-detect"]
+	path = nationality-detect
+	url = https://github.com/1234khushi/nationality-detect.git
+[submodule "animal-detection"]
+	path = animal-detection
+	url = https://github.com/1234khushi/animal-detection.git
+[submodule "emo-detection"]
+	path = emo-detection
+	url = https://github.com/1234khushi/emo-detection.git
